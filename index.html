@@ -1,528 +1,554 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nikkhil Agency </title>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Head tags (title, SEO, fonts, colours) are generated from src/config.js -->
     
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Phosphor Icons (for modern SaaS icons) -->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-
-    <!-- Calendly widget -->
-    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
-
-    <!-- Tailwind CSS (precompiled static build — no runtime CDN dependency) -->
-    <style>
-*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}body{background-color:#0b0b0f;color:#fff;overflow-x:hidden}.glass{background:hsla(0,0%,100%,.02);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid hsla(0,0%,100%,.08)}.glass-nav{background:rgba(11,11,15,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid hsla(0,0%,100%,.05)}.text-gradient{background:linear-gradient(135deg,#fff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.reveal{opacity:0;transform:translateY(30px);transition:all .8s cubic-bezier(.16,1,.3,1)}.reveal.active{opacity:1;transform:translateY(0)}.faq-content{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.4,0,.2,1)}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.bottom-4{bottom:1rem}.bottom-6{bottom:1.5rem}.bottom-\[-20\%\]{bottom:-20%}.left-1\/2{left:50%}.left-4{left:1rem}.left-\[-10\%\]{left:-10%}.left-\[20\%\]{left:20%}.right-2\.5{right:.625rem}.right-3{right:.75rem}.right-4{right:1rem}.right-\[-10\%\]{right:-10%}.top-0{top:0}.top-1\/2{top:50%}.top-2\.5{top:.625rem}.top-3{top:.75rem}.top-4{top:1rem}.top-\[-10\%\]{top:-10%}.top-\[20\%\]{top:20%}.z-0{z-index:0}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.order-1{order:1}.order-2{order:2}.order-3{order:3}.order-4{order:4}.order-5{order:5}.col-span-1{grid-column:span 1/span 1}.col-span-2{grid-column:span 2/span 2}.mx-auto{margin-left:auto;margin-right:auto}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-7{margin-bottom:1.75rem}.mb-8{margin-bottom:2rem}.mr-1{margin-right:.25rem}.mt-10{margin-top:2.5rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[16\/9\]{aspect-ratio:16/9}.aspect-\[9\/16\]{aspect-ratio:9/16}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-96{height:24rem}.h-\[500px\]{height:500px}.h-\[80\%\]{height:80%}.h-full{height:100%}.w-12{width:3rem}.w-2{width:.5rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-96{width:24rem}.w-\[500px\]{width:500px}.w-\[80\%\]{width:80%}.w-\[calc\(100\%-2rem\)\]{width:calc(100% - 2rem)}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-\[1400px\]{max-width:1400px}.max-w-lg{max-width:32rem}.max-w-xl{max-width:36rem}.flex-shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.-translate-y-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%}.translate-y-0{--tw-translate-y:0px}.transform,.translate-y-0{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes blob{0%{transform:translate(0) scale(1)}33%{transform:translate(30px,-50px) scale(1.1)}66%{transform:translate(-20px,20px) scale(.9)}to{transform:translate(0) scale(1)}}.animate-blob{animation:blob 7s infinite}@keyframes fadeInUp{0%{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.animate-fade-in-up{animation:fadeInUp .8s cubic-bezier(.16,1,.3,1) forwards}@keyframes ping{75%,to{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0,0,.2,1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-row{flex-direction:row}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.space-x-8>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem*var(--tw-space-x-reverse));margin-left:calc(2rem*(1 - var(--tw-space-x-reverse)))}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[2\.5rem\]{border-radius:2.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-t{border-top-width:1px}.border-borderLight{border-color:hsla(0,0%,100%,.08)}.border-primary\/20{border-color:rgba(124,58,237,.2)}.border-primary\/30{border-color:rgba(124,58,237,.3)}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.bg-background\/50{background-color:rgba(11,11,15,.5)}.bg-black\/20{background-color:rgba(0,0,0,.2)}.bg-primary{--tw-bg-opacity:1;background-color:rgb(124 58 237/var(--tw-bg-opacity,1))}.bg-primary\/10{background-color:rgba(124,58,237,.1)}.bg-primary\/20{background-color:rgba(124,58,237,.2)}.bg-primary\/90{background-color:rgba(124,58,237,.9)}.bg-purple-900\/20{background-color:rgba(88,28,135,.2)}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--tw-gradient-stops))}.bg-gradient-to-t{background-image:linear-gradient(to top,var(--tw-gradient-stops))}.from-black\/60{--tw-gradient-from:rgba(0,0,0,.6) var(--tw-gradient-from-position);--tw-gradient-to:transparent var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-transparent{--tw-gradient-from:transparent var(--tw-gradient-from-position);--tw-gradient-to:transparent var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),transparent var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-\[\#111118\]{--tw-gradient-to:#111118 var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.object-cover{-o-object-fit:cover;object-fit:cover}.p-2{padding:.5rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-10{padding-left:2.5rem;padding-right:2.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-16{padding-bottom:4rem}.pb-5{padding-bottom:1.25rem}.pb-6{padding-bottom:1.5rem}.pr-2{padding-right:.5rem}.pt-2{padding-top:.5rem}.pt-28{padding-top:7rem}.pt-6{padding-top:1.5rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-5xl{font-size:3rem;line-height:1}.text-\[8px\]{font-size:8px}.text-\[clamp\(11px\2c 3\.3vw\2c 4rem\)\]{font-size:clamp(11px,3.3vw,4rem)}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.text-borderLight{color:hsla(0,0%,100%,.08)}.text-primary{--tw-text-opacity:1;color:rgb(124 58 237/var(--tw-text-opacity,1))}.text-textMuted{--tw-text-opacity:1;color:rgb(156 163 175/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/5{color:hsla(0,0%,100%,.05)}.text-white\/60{color:hsla(0,0%,100%,.6)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-75{opacity:.75}.mix-blend-screen{mix-blend-mode:screen}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_20px_rgba\(124\2c 58\2c 237\2c 0\.3\)\]{--tw-shadow:0 0 20px rgba(124,58,237,.3);--tw-shadow-colored:0 0 20px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_20px_rgba\(124\2c 58\2c 237\2c 0\.4\)\]{--tw-shadow:0 0 20px rgba(124,58,237,.4);--tw-shadow-colored:0 0 20px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[inset_0_0_50px_rgba\(0\2c 0\2c 0\2c 0\.5\)\]{--tw-shadow:inset 0 0 50px rgba(0,0,0,.5);--tw-shadow-colored:inset 0 0 50px var(--tw-shadow-color)}.shadow-\[inset_0_0_50px_rgba\(0\2c 0\2c 0\2c 0\.5\)\],.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-purple-900\/10{--tw-shadow-color:rgba(88,28,135,.1);--tw-shadow:var(--tw-shadow-colored)}.blur{--tw-blur:blur(8px)}.blur,.blur-\[100px\]{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.blur-\[100px\]{--tw-blur:blur(100px)}.blur-\[120px\]{--tw-blur:blur(120px)}.blur-\[120px\],.blur-\[80px\]{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.blur-\[80px\]{--tw-blur:blur(80px)}.brightness-90{--tw-brightness:brightness(.9)}.brightness-90,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px)}.backdrop-blur-md,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px)}.backdrop-blur-xl,.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.duration-500{transition-duration:.5s}::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#0b0b0f}::-webkit-scrollbar-thumb{background:#2d2d35;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:#4b4b57}.selection\:bg-primary ::-moz-selection{--tw-bg-opacity:1;background-color:rgb(124 58 237/var(--tw-bg-opacity,1))}.selection\:bg-primary ::selection{--tw-bg-opacity:1;background-color:rgb(124 58 237/var(--tw-bg-opacity,1))}.selection\:text-white ::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white ::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:bg-primary::-moz-selection{--tw-bg-opacity:1;background-color:rgb(124 58 237/var(--tw-bg-opacity,1))}.selection\:bg-primary::selection{--tw-bg-opacity:1;background-color:rgb(124 58 237/var(--tw-bg-opacity,1))}.selection\:text-white::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem}.hover\:-translate-y-0\.5:hover,.hover\:-translate-y-1:hover{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem}.hover\:-translate-y-2:hover{--tw-translate-y:-0.5rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-primary\/30:hover{border-color:rgba(124,58,237,.3)}.hover\:bg-primaryDark:hover{--tw-bg-opacity:1;background-color:rgb(91 33 182/var(--tw-bg-opacity,1))}.hover\:bg-surface:hover{background-color:hsla(0,0%,100%,.03)}.hover\:bg-surfaceHover:hover{background-color:hsla(0,0%,100%,.05)}.hover\:bg-white\/15:hover{background-color:hsla(0,0%,100%,.15)}.hover\:text-\[\#25D366\]:hover{--tw-text-opacity:1;color:rgb(37 211 102/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:shadow-\[0_0_25px_rgba\(124\2c 58\2c 237\2c 0\.5\)\]:hover{--tw-shadow:0 0 25px rgba(124,58,237,.5);--tw-shadow-colored:0 0 25px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.hover\:shadow-\[0_0_30px_rgba\(124\2c 58\2c 237\2c 0\.5\)\]:hover{--tw-shadow:0 0 30px rgba(124,58,237,.5);--tw-shadow-colored:0 0 30px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.group:hover .group-hover\:scale-\[1\.02\]{--tw-scale-x:1.02;--tw-scale-y:1.02}.group:hover .group-hover\:scale-\[1\.02\],.group:hover .group-hover\:scale-\[1\.05\]{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-\[1\.05\]{--tw-scale-x:1.05;--tw-scale-y:1.05}.group:hover .group-hover\:bg-primary\/20{background-color:rgba(124,58,237,.2)}.group:hover .group-hover\:brightness-100{--tw-brightness:brightness(1);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}@media (min-width:640px){.sm\:w-auto{width:auto}.sm\:flex-row{flex-direction:row}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}}@media (min-width:768px){.md\:bottom-6{bottom:1.5rem}.md\:left-6{left:1.5rem}.md\:right-3{right:.75rem}.md\:right-4{right:1rem}.md\:top-3{top:.75rem}.md\:top-4{top:1rem}.md\:col-span-4{grid-column:span 4/span 4}.md\:mr-2{margin-right:.5rem}.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:h-10{height:2.5rem}.md\:h-20{height:5rem}.md\:h-8{height:2rem}.md\:h-9{height:2.25rem}.md\:w-10{width:2.5rem}.md\:w-8{width:2rem}.md\:w-9{width:2.25rem}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:gap-3{gap:.75rem}.md\:rounded-3xl{border-radius:1.5rem}.md\:p-12{padding:3rem}.md\:text-left{text-align:left}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-\[10px\]{font-size:10px}.md\:text-base{font-size:1rem;line-height:1.5rem}.md\:text-lg{font-size:1.125rem;line-height:1.75rem}.md\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:1024px){.lg\:order-1{order:1}.lg\:order-2{order:2}.lg\:order-3{order:3}.lg\:order-4{order:4}.lg\:order-5{order:5}.lg\:col-span-3{grid-column:span 3/span 3}.lg\:grid-cols-7{grid-template-columns:repeat(7,minmax(0,1fr))}.lg\:gap-4{gap:1rem}.lg\:px-12{padding-left:3rem;padding-right:3rem}.lg\:px-8{padding-left:2rem;padding-right:2rem}}
-    </style>
-</head>
-<body class="antialiased selection:bg-primary selection:text-white">
-
-    <!-- Background Ambient Gradients -->
-    <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
-        <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-primary/20 rounded-full mix-blend-screen filter blur-[100px] animate-blob"></div>
-        <div class="absolute top-[20%] right-[-10%] w-96 h-96 bg-purple-900/20 rounded-full mix-blend-screen filter blur-[100px] animate-blob animation-delay-2000"></div>
-        <div class="absolute bottom-[-20%] left-[20%] w-[500px] h-[500px] bg-primary/10 rounded-full mix-blend-screen filter blur-[120px] animate-blob animation-delay-4000"></div>
-    </div>
-
-    <!-- Navigation -->
-    <header class="fixed top-0 w-full z-50 glass-nav transition-all duration-300" id="navbar">
-        <div class="max-w-[1400px] mx-auto px-6 sm:px-8 lg:px-12">
-            <div class="flex justify-between items-center h-16 md:h-20">
-                <!-- Logo -->
-                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
-                    <span class="font-bold text-2xl tracking-tight text-white">Nikkhil<span class="text-primary">.</span></span>
-                </div>
-
-                <!-- Desktop Menu -->
-                <nav class="hidden md:flex space-x-8">
-                    <a href="#home" class="text-textMuted hover:text-white text-sm font-medium transition-colors">Home</a>
-                    <a href="#work" class="text-textMuted hover:text-white text-sm font-medium transition-colors">Work</a>
-                    <a href="#features" class="text-textMuted hover:text-white text-sm font-medium transition-colors">Features</a>
-                    <a href="#testimonials" class="text-textMuted hover:text-white text-sm font-medium transition-colors">Testimonials</a>
-                    <a href="#faq" class="text-textMuted hover:text-white text-sm font-medium transition-colors">FAQs</a>
-                </nav>
-
-                <!-- CTA Button -->
-                <div class="hidden md:flex">
-                    <button onclick="Calendly.initPopupWidget({url: 'https://calendly.com/nikkhil-agency/30min'});return false;" class="bg-primary hover:bg-primaryDark text-white px-5 py-2.5 rounded-full text-sm font-medium transition-all shadow-[0_0_20px_rgba(124,58,237,0.3)] hover:shadow-[0_0_25px_rgba(124,58,237,0.5)] transform hover:-translate-y-0.5">
-                        Book Call
-                    </button>
-                </div>
-
-                <!-- Mobile menu button -->
-                <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-textMuted hover:text-white p-2">
-                        <i class="ph ph-list text-2xl"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden glass border-t border-borderLight absolute w-full">
-            <div class="px-6 pt-2 pb-6 space-y-1">
-                <a href="#home" class="block px-3 py-3 text-sm font-medium text-textMuted hover:text-white hover:bg-surface rounded-lg">Home</a>
-                <a href="#work" class="block px-3 py-3 text-sm font-medium text-textMuted hover:text-white hover:bg-surface rounded-lg">Work</a>
-                <a href="#features" class="block px-3 py-3 text-sm font-medium text-textMuted hover:text-white hover:bg-surface rounded-lg">Features</a>
-                <a href="#testimonials" class="block px-3 py-3 text-sm font-medium text-textMuted hover:text-white hover:bg-surface rounded-lg">Testimonials</a>
-                <a href="#faq" class="block px-3 py-3 text-sm font-medium text-textMuted hover:text-white hover:bg-surface rounded-lg">FAQs</a>
-                <button onclick="Calendly.initPopupWidget({url: 'https://calendly.com/nikkhil-agency/30min'});return false;" class="w-full block px-3 py-3 mt-4 text-center text-sm font-medium bg-primary text-white rounded-lg">Book Call</button>
-            </div>
-        </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="relative z-10 pt-28 pb-16">
-        
-        <!-- Hero Section -->
-        <section id="home" class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center pt-8 pb-16">
-            
-            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass border border-primary/30 mb-6 animate-fade-in-up">
-                <span class="relative flex h-2 w-2">
-                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-                  <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-                </span>
-                <span class="text-xs font-medium text-primary">Accepting new clients</span>
-            </div>
-
-            <!-- Intro Heading: Responsive clamp size and whitespace-nowrap force a single line -->
-            <h1 class="text-[clamp(11px,3.3vw,4rem)] font-bold tracking-tight mb-7 w-full whitespace-nowrap animate-fade-in-up" style="animation-delay: 0.1s;">
-                <span class="text-white mr-1 md:mr-2">VIDEO CONTENT DESIGNED TO</span>
-                <br class="hidden md:block" />
-                <span class="text-gradient">ENGAGE AND CONVERT</span>
-            </h1>
-            
-            <p class="text-base md:text-lg text-textMuted mb-8 max-w-xl animate-fade-in-up" style="animation-delay: 0.2s;">
-                We create scroll-stopping content that helps brands reach more people and leave a lasting impression.
-            </p>
-            
-            <div class="flex flex-col sm:flex-row gap-4 mb-16 animate-fade-in-up" style="animation-delay: 0.3s;">
-                <button onclick="Calendly.initPopupWidget({url: 'https://calendly.com/nikkhil-agency/30min'});return false;" class="bg-primary hover:bg-primaryDark text-white px-7 py-3 rounded-full text-sm font-medium transition-all shadow-[0_0_20px_rgba(124,58,237,0.3)] hover:shadow-[0_0_30px_rgba(124,58,237,0.5)] transform hover:-translate-y-1 flex items-center justify-center gap-2">
-                    Book Call <i class="ph ph-arrow-right"></i>
-                </button>
-                <a href="#work" class="glass hover:bg-surface text-white px-7 py-3 rounded-full text-sm font-medium transition-all flex items-center justify-center gap-2">
-                    View Work <i class="ph ph-play-circle"></i>
-                </a>
-            </div>
-
-            <!-- Video Showcase Grid -->
-            <!-- Layout: [ Vertical ] [ Vertical ] [ Featured Horizontal ] [ Vertical ] [ Vertical ] on lg screens -->
-            <div id="work" class="w-full mx-auto reveal mt-8">
-                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-3 lg:gap-4 w-full">
-                    
-                    <!-- Vertical 1 -->
-                    <div class="col-span-1 order-2 lg:order-1 aspect-[9/16] rounded-2xl md:rounded-3xl overflow-hidden glass relative group shadow-xl">
-                        <video src="https://res.cloudinary.com/db03j9poy/video/upload/q_auto/f_auto/v1781999533/Joy_8_1_cp0d4l.mp4" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-500 transform group-hover:scale-[1.05]"></video>
-                        <div class="absolute inset-0 shadow-[inset_0_0_50px_rgba(0,0,0,0.5)] pointer-events-none"></div>
-                        <button onclick="toggleMute(this)" class="mute-btn absolute top-2.5 right-2.5 md:top-3 md:right-3 z-20 w-7 h-7 md:w-8 md:h-8 rounded-full glass backdrop-blur-md flex items-center justify-center text-white hover:bg-white/15 transition-all duration-300" aria-label="Unmute video">
-                            <i class="ph-fill ph-speaker-x mute-icon text-xs md:text-sm"></i>
-                        </button>
-                    </div>
-
-                    <!-- Vertical 2 -->
-                    <div class="col-span-1 order-3 lg:order-2 aspect-[9/16] rounded-2xl md:rounded-3xl overflow-hidden glass relative group shadow-xl">
-                        <video src="https://res.cloudinary.com/db03j9poy/video/upload/q_auto/f_auto/v1781999518/Joy_1_xvejlb.mp4" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-500 transform group-hover:scale-[1.05]"></video>
-                        <div class="absolute inset-0 shadow-[inset_0_0_50px_rgba(0,0,0,0.5)] pointer-events-none"></div>
-                        <button onclick="toggleMute(this)" class="mute-btn absolute top-2.5 right-2.5 md:top-3 md:right-3 z-20 w-7 h-7 md:w-8 md:h-8 rounded-full glass backdrop-blur-md flex items-center justify-center text-white hover:bg-white/15 transition-all duration-300" aria-label="Unmute video">
-                            <i class="ph-fill ph-speaker-x mute-icon text-xs md:text-sm"></i>
-                        </button>
-                    </div>
-
-                    <!-- Featured Horizontal Video -->
-                    <div class="col-span-2 md:col-span-4 lg:col-span-3 order-1 lg:order-3 aspect-[16/9] rounded-2xl md:rounded-3xl overflow-hidden glass relative group shadow-2xl shadow-purple-900/10">
-                        <video src="https://res.cloudinary.com/db03j9poy/video/upload/q_auto/f_auto/v1781915173/Reel_1_n1qthu.mp4" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-500 transform group-hover:scale-[1.02]"></video>
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
-                        <div class="absolute bottom-4 left-4 md:bottom-6 md:left-6 z-10">
-                            <div class="text-left">
-                                <p class="text-white font-medium text-xs md:text-sm">Show Reel</p>
-                                <p class="text-white/60 text-[8px] md:text-[10px]">Nikkhil</p>
-                            </div>
-                        </div>
-                        <button onclick="toggleMute(this)" class="mute-btn absolute top-3 right-3 md:top-4 md:right-4 z-20 w-8 h-8 md:w-9 md:h-9 rounded-full glass backdrop-blur-md flex items-center justify-center text-white hover:bg-white/15 transition-all duration-300" aria-label="Unmute video">
-                            <i class="ph-fill ph-speaker-x mute-icon text-sm md:text-base"></i>
-                        </button>
-                    </div>
-
-                    <!-- Vertical 3 -->
-                    <div class="col-span-1 order-4 lg:order-4 aspect-[9/16] rounded-2xl md:rounded-3xl overflow-hidden glass relative group shadow-xl">
-                        <video src="https://res.cloudinary.com/db03j9poy/video/upload/q_auto/f_auto/v1781999500/Nikhil_12_1_jsmvh8.mp4" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-500 transform group-hover:scale-[1.05]"></video>
-                        <div class="absolute inset-0 shadow-[inset_0_0_50px_rgba(0,0,0,0.5)] pointer-events-none"></div>
-                        <button onclick="toggleMute(this)" class="mute-btn absolute top-2.5 right-2.5 md:top-3 md:right-3 z-20 w-7 h-7 md:w-8 md:h-8 rounded-full glass backdrop-blur-md flex items-center justify-center text-white hover:bg-white/15 transition-all duration-300" aria-label="Unmute video">
-                            <i class="ph-fill ph-speaker-x mute-icon text-xs md:text-sm"></i>
-                        </button>
-                    </div>
-
-                    <!-- Vertical 4 -->
-                    <div class="col-span-1 order-5 lg:order-5 aspect-[9/16] rounded-2xl md:rounded-3xl overflow-hidden glass relative group shadow-xl">
-                        <video src="https://res.cloudinary.com/db03j9poy/video/upload/q_auto/f_auto/v1781999513/Joy_4_1_fc69un.mp4" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-500 transform group-hover:scale-[1.05]"></video>
-                        <div class="absolute inset-0 shadow-[inset_0_0_50px_rgba(0,0,0,0.5)] pointer-events-none"></div>
-                        <button onclick="toggleMute(this)" class="mute-btn absolute top-2.5 right-2.5 md:top-3 md:right-3 z-20 w-7 h-7 md:w-8 md:h-8 rounded-full glass backdrop-blur-md flex items-center justify-center text-white hover:bg-white/15 transition-all duration-300" aria-label="Unmute video">
-                            <i class="ph-fill ph-speaker-x mute-icon text-xs md:text-sm"></i>
-                        </button>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Features Section -->
-        <section id="features" class="py-16 relative z-10">
-            <div class="max-w-4xl mx-auto px-6 sm:px-8 lg:px-12">
-                <div class="text-center mb-12 reveal">
-                    <h2 class="text-primary font-semibold tracking-wide uppercase text-xs mb-2">Our Expertise</h2>
-                    <h3 class="text-2xl md:text-4xl font-bold text-white mb-3 tracking-tight">We're simply the best at what we do</h3>
-                    <p class="text-textMuted max-w-xl mx-auto text-base">Delivering high-end results tailored to your brand's unique voice and goals.</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    
-                    <!-- Feature 1 -->
-                    <div class="glass p-6 rounded-3xl hover:bg-surfaceHover transition-all duration-300 transform hover:-translate-y-2 reveal group">
-                        <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors border border-primary/20">
-                            <i class="ph ph-trend-up text-xl text-primary"></i>
-                        </div>
-                        <h4 class="text-lg font-bold text-white mb-2">Grow within Months</h4>
-                        <p class="text-textMuted text-sm leading-relaxed">
-                            We help you increase your viewership count within a set period. Turn casual scrollers into loyal followers.
-                        </p>
-                    </div>
-
-                    <!-- Feature 2 -->
-                    <div class="glass p-6 rounded-3xl hover:bg-surfaceHover transition-all duration-300 transform hover:-translate-y-2 reveal group" style="transition-delay: 100ms;">
-                        <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors border border-primary/20">
-                            <i class="ph ph-bezier-curve text-xl text-primary"></i>
-                        </div>
-                        <h4 class="text-lg font-bold text-white mb-2">Custom Design</h4>
-                        <p class="text-textMuted text-sm leading-relaxed">
-                            Custom elements built from scratch to cater your specific needs. Stand out with a unique visual identity.
-                        </p>
-                    </div>
-
-                    <!-- Feature 3 -->
-                    <div class="glass p-6 rounded-3xl hover:bg-surfaceHover transition-all duration-300 transform hover:-translate-y-2 reveal group" style="transition-delay: 200ms;">
-                        <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors border border-primary/20">
-                            <i class="ph ph-rocket-launch text-xl text-primary"></i>
-                        </div>
-                        <h4 class="text-lg font-bold text-white mb-2">Proven Growth Methods</h4>
-                        <p class="text-textMuted text-sm leading-relaxed">
-                            Elevate your podcast to new heights with our unique growth strategies engineered for modern platforms.
-                        </p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimonials Section -->
-        <section id="testimonials" class="py-16 relative z-10 border-t border-borderLight bg-gradient-to-b from-transparent to-[#111118]">
-            <div class="max-w-4xl mx-auto px-6 sm:px-8 lg:px-12">
-                <div class="text-center mb-12 reveal">
-                    <h2 class="text-primary font-semibold tracking-wide uppercase text-xs mb-2">Client Success</h2>
-                    <h3 class="text-2xl md:text-4xl font-bold text-white mb-3 tracking-tight">What Our Clients Say</h3>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                    
-                    <!-- Testimonial 1 -->
-                    <div class="glass p-6 rounded-3xl flex flex-col justify-between reveal hover:border-primary/30 transition-colors duration-300 relative overflow-hidden">
-                        <i class="ph-fill ph-quotes text-5xl absolute top-4 right-4 text-white/5 z-0"></i>
-                        <p class="text-textMuted text-sm pr-2 leading-relaxed mb-6 relative z-10">
-                            "The quality of work and delivery time are unmatched. They truly help you develop a unique brand style, giving you a one of a kind presence."
-                        </p>
-                        <div class="flex items-center border-t border-borderLight pt-6">
-                            <div>
-                                <h5 class="text-white font-semibold text-sm">Imran Gardezi</h5>
-                                <p class="text-xs text-primary">Founder, Modh</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Testimonial 2 -->
-                    <div class="glass p-6 rounded-3xl flex flex-col justify-between reveal hover:border-primary/30 transition-colors duration-300 relative overflow-hidden" style="transition-delay: 100ms;">
-                        <i class="ph-fill ph-quotes text-5xl absolute top-4 right-4 text-white/5 z-0"></i>
-                        <p class="text-textMuted text-sm pr-2 leading-relaxed mb-6 relative z-10">
-                            "They helped refine my brand style and created some very creative videos for my podcast. Clear communication, fast turnarounds, and easy to collaborate with - I really enjoy working with them!"
-                        </p>
-                        <div class="flex items-center border-t border-borderLight pt-6">
-                            <div>
-                                <h5 class="text-white font-semibold text-sm">Hamel Husain</h5>
-                                <p class="text-xs text-primary">Founder, Maven</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Testimonial 3 -->
-                    <div class="glass p-6 rounded-3xl flex flex-col justify-between reveal hover:border-primary/30 transition-colors duration-300 relative overflow-hidden" style="transition-delay: 200ms;">
-                        <i class="ph-fill ph-quotes text-5xl absolute top-4 right-4 text-white/5 z-0"></i>
-                        <p class="text-textMuted text-sm pr-2 leading-relaxed mb-6 relative z-10">
-                            "Working with this team has completely transformed our content quality. Their attention to detail, creative approach, and ability to deliver on time made the entire process effortless. Every video feels polished."
-                        </p>
-                        <div class="flex items-center border-t border-borderLight pt-6">
-                            <div>
-                                <h5 class="text-white font-semibold text-sm">Robert</h5>
-                                <p class="text-xs text-primary">Founder, Clarity</p>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ Section -->
-        <section id="faq" class="py-16 relative z-10 max-w-2xl mx-auto px-6 sm:px-8 lg:px-12">
-            <div class="text-center mb-12 reveal">
-                <h2 class="text-2xl md:text-4xl font-bold text-white mb-3 tracking-tight">Got Questions?</h2>
-                <p class="text-textMuted text-base">Everything you need to know about our process.</p>
-            </div>
-
-            <div class="space-y-3 reveal">
-                
-                <!-- FAQ Item 1 -->
-                <div class="glass rounded-2xl overflow-hidden faq-item border border-borderLight">
-                    <button class="w-full px-5 py-4 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
-                        <span class="text-base font-medium text-white">What do we do?</span>
-                        <i class="ph ph-caret-down text-textMuted transition-transform duration-300 faq-icon"></i>
-                    </button>
-                    <div class="faq-content bg-black/20">
-                        <p class="px-5 pb-5 text-sm text-textMuted leading-relaxed">
-                            We transform raw footage into premium content that captures attention and drives results. From short-form videos and podcasts to motion graphics and branded content, we handle every aspect of post-production.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 2 -->
-                <div class="glass rounded-2xl overflow-hidden faq-item border border-borderLight">
-                    <button class="w-full px-5 py-4 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
-                        <span class="text-base font-medium text-white">Why work with us?</span>
-                        <i class="ph ph-caret-down text-textMuted transition-transform duration-300 faq-icon"></i>
-                    </button>
-                    <div class="faq-content bg-black/20">
-                        <p class="px-5 pb-5 text-sm text-textMuted leading-relaxed">
-                            Because great content deserves great execution. We combine creative storytelling, technical expertise, and fast turnaround times to deliver videos that look professional, engage audiences, and strengthen your brand.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 3 -->
-                <div class="glass rounded-2xl overflow-hidden faq-item border border-borderLight">
-                    <button class="w-full px-5 py-4 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
-                        <span class="text-base font-medium text-white">How does it work?</span>
-                        <i class="ph ph-caret-down text-textMuted transition-transform duration-300 faq-icon"></i>
-                    </button>
-                    <div class="faq-content bg-black/20">
-                        <p class="px-5 pb-5 text-sm text-textMuted leading-relaxed">
-                            Share your footage and requirements. We edit, refine, and bring your vision to life. Review and request revisions. Receive polished content ready for publishing.
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Book Now Section -->
-        <section id="book" class="py-16 relative z-10 px-6 sm:px-8 lg:px-12">
-            <div class="max-w-3xl mx-auto glass rounded-[2.5rem] p-8 md:p-12 text-center relative overflow-hidden reveal border border-primary/20">
-                
-                <!-- Inner Glow -->
-                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[80%] bg-primary/20 blur-[80px] rounded-full pointer-events-none z-0"></div>
-                
-                <div class="relative z-10">
-                    <h2 class="text-3xl md:text-5xl font-bold text-white mb-4 tracking-tight">Ready to take your podcast<br class="hidden md:block"/> to the next level?</h2>
-                    <p class="text-base text-textMuted mb-10 max-w-lg mx-auto">Let's create something extraordinary together. Reach out to us through any of the channels below.</p>
-                    
-                    <!-- Primary Booking Button -->
-                    <div class="flex justify-center mb-6">
-                        <button onclick="Calendly.initPopupWidget({url: 'https://calendly.com/nikkhil-agency/30min'});return false;" class="w-full sm:w-auto bg-primary hover:bg-primaryDark text-white px-10 py-4 rounded-full text-lg font-medium transition-all shadow-[0_0_20px_rgba(124,58,237,0.3)] hover:shadow-[0_0_30px_rgba(124,58,237,0.5)] transform hover:-translate-y-1 flex items-center justify-center gap-2">
-                            Book a Call <i class="ph ph-calendar-plus text-xl"></i>
-                        </button>
-                    </div>
-                    
-                    <!-- Secondary Links (Email / WhatsApp) -->
-                    <div class="flex flex-row items-center justify-center gap-6 text-sm">
-                        <a href="mailto:nikkhil.agency@gmail.com" class="text-textMuted hover:text-white transition-colors flex items-center gap-2">
-                            <i class="ph ph-envelope-simple text-lg"></i> Email Us
-                        </a>
-                        <span class="text-borderLight">|</span>
-                        <a href="https://wa.me/919460922273" target="_blank" class="text-textMuted hover:text-[#25D366] transition-colors flex items-center gap-2">
-                            <i class="ph ph-whatsapp-logo text-lg"></i> WhatsApp
-                        </a>
-                    </div>
-
-                    <div class="mt-10 flex flex-wrap justify-center gap-5 text-xs text-textMuted">
-                        <div class="flex items-center gap-1.5"><i class="ph-fill ph-check-circle text-primary text-sm"></i> Fast Turnaround</div>
-                        <div class="flex items-center gap-1.5"><i class="ph-fill ph-check-circle text-primary text-sm"></i> Premium Quality</div>
-                        <div class="flex items-center gap-1.5"><i class="ph-fill ph-check-circle text-primary text-sm"></i> Easy Revisions</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="border-t border-borderLight py-8 relative z-10 bg-background/50 backdrop-blur-sm">
-        <div class="max-w-[1400px] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-4">
-            <div class="flex items-center gap-2">
-                <span class="font-bold text-lg text-white">Nikkhil<span class="text-primary">.</span></span>
-            </div>
-            <p class="text-textMuted text-xs text-center md:text-left">
-                &copy; 2026 Nikkhil Agency. All rights reserved.
-            </p>
-            <div class="flex items-center gap-4">
-                <!-- Empty div kept for spacing/layout consistency -->
-            </div>
-        </div>
-    </footer>
-
-    <!-- Mobile Sticky CTA -->
-    <div class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] z-50 transition-transform duration-300 translate-y-0" id="mobile-cta">
-        <button onclick="Calendly.initPopupWidget({url: 'https://calendly.com/nikkhil-agency/30min'});return false;" class="w-full bg-primary/90 backdrop-blur-xl border border-white/10 text-white py-3 rounded-full text-sm font-medium shadow-[0_0_20px_rgba(124,58,237,0.4)] flex items-center justify-center gap-2">
-            Book Call Now <i class="ph ph-arrow-right"></i>
-        </button>
-    </div>
-
-    <!-- Scripts -->
+<title>Nikkhil Agency | Video editing for creators &amp; brands</title>
+<meta name="description" content="Short-form, YouTube and podcast editing for creators and brands in the US, UK and Australia. Fast overnight turnaround, premium quality, easy revisions.">
+<link rel="canonical" href="https://nikkhil.in/">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nikkhil Agency">
+<meta property="og:title" content="Nikkhil Agency | Video editing for creators &amp; brands">
+<meta property="og:description" content="Short-form, YouTube and podcast editing for creators and brands in the US, UK and Australia. Fast overnight turnaround, premium quality, easy revisions.">
+<meta property="og:url" content="https://nikkhil.in/">
+<meta property="og:image" content="https://res.cloudinary.com/db03j9poy/video/upload/so_4,w_1200,h_630,c_fill,q_auto/Reel_1_n1qthu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nikkhil Agency | Video editing for creators &amp; brands">
+<meta name="twitter:description" content="Short-form, YouTube and podcast editing for creators and brands in the US, UK and Australia. Fast overnight turnaround, premium quality, easy revisions.">
+<meta name="twitter:image" content="https://res.cloudinary.com/db03j9poy/video/upload/so_4,w_1200,h_630,c_fill,q_auto/Reel_1_n1qthu.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap">
+<style>:root{--bg:#FFFFFF;--bg-alt:#F7F8F4;--ink:#0E1A12;--body:#4A5650;--border:#E5E8E2;--accent:#3CCB4A;--forest:#0B3D20;--mint:#EAF8EC;--f-head:'Bricolage Grotesque',system-ui,sans-serif;--f-body:'Inter Tight',system-ui,sans-serif;--f-accent:'Instrument Serif',Georgia,serif}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Nikkhil Agency","url":"https://nikkhil.in","email":"nikkhil.agency@gmail.com","telephone":"+919460922273","description":"Short-form, YouTube and podcast editing for creators and brands in the US, UK and Australia. Fast overnight turnaround, premium quality, easy revisions.","image":"https://res.cloudinary.com/db03j9poy/video/upload/so_4,w_1200,h_630,c_fill,q_auto/Reel_1_n1qthu.jpg","areaServed":["US","GB","AU","CA","Europe"],"priceRange":"$599–$2,199 per month"}</script>
     <script>
-        // Video Mute/Unmute Toggle (only one video plays audio at a time)
-        function toggleMute(button) {
-            const tile = button.closest('.group');
-            const video = tile.querySelector('video');
-            const wasMuted = video.muted;
-
-            // Mute every video on the page and reset all buttons to the muted icon/state
-            document.querySelectorAll('#work video').forEach(v => { v.muted = true; });
-            document.querySelectorAll('.mute-btn').forEach(btn => {
-                btn.setAttribute('aria-label', 'Unmute video');
-                const icon = btn.querySelector('.mute-icon');
-                icon.classList.remove('ph-speaker-high');
-                icon.classList.add('ph-speaker-x');
-            });
-
-            // If the clicked video was muted, unmute just this one
-            if (wasMuted) {
-                video.muted = false;
-                button.setAttribute('aria-label', 'Mute video');
-                const icon = button.querySelector('.mute-icon');
-                icon.classList.remove('ph-speaker-x');
-                icon.classList.add('ph-speaker-high');
-            }
-        }
-
-        // Mobile Menu Toggle
-        const btn = document.getElementById('mobile-menu-btn');
-        const menu = document.getElementById('mobile-menu');
-
-        btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
-        });
-
-        // Close mobile menu on link click
-        menu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                menu.classList.add('hidden');
-            });
-        });
-
-        // FAQ Accordion Logic
-        function toggleFaq(button) {
-            const content = button.nextElementSibling;
-            const icon = button.querySelector('.faq-icon');
-            
-            // Close all other open FAQs
-            const allContents = document.querySelectorAll('.faq-content');
-            const allIcons = document.querySelectorAll('.faq-icon');
-            
-            allContents.forEach((c) => {
-                if (c !== content && c.style.maxHeight) {
-                    c.style.maxHeight = null;
-                }
-            });
-            allIcons.forEach((i) => {
-                if (i !== icon) {
-                    i.style.transform = 'rotate(0deg)';
-                }
-            });
-
-            // Toggle current FAQ
-            if (content.style.maxHeight) {
-                content.style.maxHeight = null;
-                icon.style.transform = 'rotate(0deg)';
-            } else {
-                content.style.maxHeight = content.scrollHeight + "px";
-                icon.style.transform = 'rotate(180deg)';
-            }
-        }
-
-        // Scroll Reveal Animation via Intersection Observer
-        const revealElements = document.querySelectorAll('.reveal');
-        
-        const revealOptions = {
-            threshold: 0.1,
-            rootMargin: "0px 0px -50px 0px"
-        };
-
-        const revealOnScroll = new IntersectionObserver(function(entries, observer) {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) {
-                    return;
-                } else {
-                    entry.target.classList.add('active');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, revealOptions);
-
-        revealElements.forEach(el => {
-            revealOnScroll.observe(el);
-        });
-
-        // Navbar blur on scroll & Mobile CTA hide on footer
-        const navbar = document.getElementById('navbar');
-        const mobileCta = document.getElementById('mobile-cta');
-        const footer = document.querySelector('footer');
-
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('shadow-lg');
-                navbar.style.background = 'rgba(11, 11, 15, 0.85)';
-            } else {
-                navbar.classList.remove('shadow-lg');
-                navbar.style.background = 'rgba(11, 11, 15, 0.7)';
-            }
-
-            // Hide Mobile CTA near bottom so it doesn't cover footer
-            const footerRect = footer.getBoundingClientRect();
-            if (footerRect.top <= window.innerHeight && window.innerWidth < 768) {
-                mobileCta.style.transform = 'translate(-50%, 150%)';
-            } else if (window.innerWidth < 768) {
-                mobileCta.style.transform = 'translate(-50%, 0)';
-            }
-        });
+      // Mark JS as available so reveal animations can hide content before they run.
+      // Safety net: if the main script hasn't started after 3s, show everything.
+      document.documentElement.classList.add('js');
+      setTimeout(function () { if (!window.__ready) document.documentElement.classList.remove('js'); }, 3000);
     </script>
+    <script type="module" crossorigin src="/assets/index-C4snOBZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/style-CQsG6yr-.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Voiceflow AI Chat Widget -->
-    <script type="text/javascript">
-      (function(d, t) {
-          var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
-          v.onload = function() {
-            window.voiceflow.chat.load({
-              verify: { projectID: '6a35e12b0ffcd3cbae1afdbf' },
-              url: 'https://general-runtime.voiceflow.com',
-              voice: {
-                url: "https://runtime-api.voiceflow.com"
-              }
-            });
-          }
-          v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
-      })(document, 'script');
-    </script>
-</body>
+<header class="nav" data-nav>
+  <div class="nav__inner container">
+    <a class="wordmark" href="#top" aria-label="Nikkhil Agency — home">Nikkhil<span>.</span></a>
+    <nav class="nav__links" aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#b2b">B2B</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+    <div class="nav__cta"><a class="btn btn--primary magnetic btn--sm" href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><span class="btn__label">Book a call</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu hidden>
+    <ul><li><a href="#work" data-menu-link><span class="mm-num">01</span>Work</a></li><li><a href="#services" data-menu-link><span class="mm-num">02</span>Services</a></li><li><a href="#pricing" data-menu-link><span class="mm-num">03</span>Pricing</a></li><li><a href="#b2b" data-menu-link><span class="mm-num">04</span>B2B</a></li><li><a href="#contact" data-menu-link><span class="mm-num">05</span>Contact</a></li></ul>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--primary  " href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><span class="btn__label">Book a call</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a href="mailto:nikkhil.agency@gmail.com">nikkhil.agency@gmail.com</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <p class="badge" data-hero-fade><span class="badge__dot"></span>Currently accepting new clients</p>
+      <h1 class="hero__title" aria-label="Video that hooks, holds and converts.">
+        <span class="line"><span class="line__in">Video that</span></span>
+        <span class="line"><span class="line__in"><em>hooks</em>, holds</span></span>
+        <span class="line"><span class="line__in">and converts.</span></span>
+      </h1>
+      <p class="hero__sub" data-hero-fade>
+        Short-form, YouTube and podcast editing for creators and brands across the US, UK and Australia.
+        We edit while you sleep, so your drafts are waiting when you wake up.
+      </p>
+      <div class="hero__ctas" data-hero-fade>
+        <a class="btn btn--primary magnetic " href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><span class="btn__label">Book a call</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <a class="btn btn--ghost magnetic " href="#work"><span class="btn__label">See our work</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+
+    <div class="hero__visual" data-hero-visual>
+      <div class="frame3d" data-frame3d>
+        <div class="frame3d__glow" aria-hidden="true"></div>
+        <div class="frame3d__device">
+          <video class="frame3d__video" data-hero-video muted loop playsinline preload="none" crossorigin="anonymous"
+            poster="https://res.cloudinary.com/db03j9poy/video/upload/so_auto,f_auto,q_auto,w_960,c_limit/Reel_1_n1qthu.jpg"
+            data-src-desktop="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto:eco,w_960,c_limit,eo_20/Reel_1_n1qthu"
+            data-src-mobile="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto:eco,w_640,c_limit,eo_20/Reel_1_n1qthu"
+            aria-label="Nikkhil Agency showreel (muted preview)"></video>
+          <canvas class="frame3d__canvas" data-hero-canvas aria-hidden="true"></canvas>
+        </div>
+        <button class="frame3d__play" type="button" data-lightbox
+          data-video="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto,w_1280,c_limit/Reel_1_n1qthu" data-orientation="horizontal" data-title="Nikkhil Agency showreel">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></svg><span>Watch the reel</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" data-marquee>
+      <span>Reels</span><i>✦</i><span>TikTok</span><i>✦</i><span>Shorts</span><i>✦</i><span>YouTube</span><i>✦</i><span>Podcasts</span><i>✦</i><span>Motion graphics</span><i>✦</i><span>Branded content</span><i>✦</i><span>Thumbnails</span><i>✦</i><span>Reels</span><i>✦</i><span>TikTok</span><i>✦</i><span>Shorts</span><i>✦</i><span>YouTube</span><i>✦</i><span>Podcasts</span><i>✦</i><span>Motion graphics</span><i>✦</i><span>Branded content</span><i>✦</i><span>Thumbnails</span><i>✦</i>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work" data-work>
+  <div class="container work__head">
+    <p class="eyebrow">Selected work</p>
+    <h2 class="h2" data-split>Edits made to be <em>watched</em> to the end.</h2>
+    <p class="work__hint"><span class="hide-touch">Hover to preview, click to watch with sound.</span><span class="show-touch">Tap any video to watch with sound.</span></p>
+  </div>
+  <div class="work__viewport" data-work-viewport>
+    <ul class="work__track" data-work-track>
+      <li class="work-card work-card--h" data-work-card>
+        <button type="button" class="work-card__btn" data-lightbox
+          data-video="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto,w_1280,c_limit/Reel_1_n1qthu"
+          data-preview="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto:eco,w_720,c_limit,eo_8/Reel_1_n1qthu"
+          data-orientation="horizontal" data-title="Showreel"
+          aria-label="Play Showreel">
+          <span class="work-card__media" data-parallax-media>
+            <img src="https://res.cloudinary.com/db03j9poy/video/upload/so_auto,f_auto,q_auto,w_960,c_limit/Reel_1_n1qthu.jpg" alt="Showreel: Highlights edit by Nikkhil Agency"
+              loading="lazy" decoding="async" width="960" height="540">
+          </span>
+          <span class="work-card__play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></svg></span>
+          <span class="work-card__meta">
+            <span class="work-card__num">01</span>
+            <span class="work-card__title">Showreel</span>
+            <span class="tag">Highlights</span>
+          </span>
+        </button>
+      </li>
+      <li class="work-card work-card--v" data-work-card>
+        <button type="button" class="work-card__btn" data-lightbox
+          data-video="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto,w_720,c_limit/Joy_1_xvejlb"
+          data-preview="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto:eco,w_400,c_limit,eo_8/Joy_1_xvejlb"
+          data-orientation="vertical" data-title="Short-form reel"
+          aria-label="Play Short-form reel">
+          <span class="work-card__media" data-parallax-media>
+            <img src="https://res.cloudinary.com/db03j9poy/video/upload/so_auto,f_auto,q_auto,w_480,c_limit/Joy_1_xvejlb.jpg" alt="Short-form reel: Reels / TikTok edit by Nikkhil Agency"
+              loading="lazy" decoding="async" width="480" height="853">
+          </span>
+          <span class="work-card__play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></svg></span>
+          <span class="work-card__meta">
+            <span class="work-card__num">02</span>
+            <span class="work-card__title">Short-form reel</span>
+            <span class="tag">Reels / TikTok</span>
+          </span>
+        </button>
+      </li>
+      <li class="work-card work-card--h" data-work-card>
+        <button type="button" class="work-card__btn" data-lightbox
+          data-video="https://res.cloudinary.com/db03j9poy/video/upload/a_-90/f_auto:video,q_auto,w_1280,c_limit,so_3/website/oberoi-smart-investor"
+          data-preview="https://res.cloudinary.com/db03j9poy/video/upload/a_-90/f_auto:video,q_auto:eco,w_720,c_limit,so_3,du_8/website/oberoi-smart-investor"
+          data-orientation="horizontal" data-title="Oberoi — Smart Investor"
+          aria-label="Play Oberoi — Smart Investor">
+          <span class="work-card__media" data-parallax-media>
+            <img src="https://res.cloudinary.com/db03j9poy/video/upload/a_-90/so_15,f_auto,q_auto,w_960,c_limit/website/oberoi-smart-investor.jpg" alt="Oberoi — Smart Investor: Branded content edit by Nikkhil Agency"
+              loading="lazy" decoding="async" width="960" height="540">
+          </span>
+          <span class="work-card__play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></svg></span>
+          <span class="work-card__meta">
+            <span class="work-card__num">03</span>
+            <span class="work-card__title">Oberoi — Smart Investor</span>
+            <span class="tag">Branded content</span>
+          </span>
+        </button>
+      </li>
+      <li class="work-card work-card--v" data-work-card>
+        <button type="button" class="work-card__btn" data-lightbox
+          data-video="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto,w_720,c_limit/Joy_2_tmrovc"
+          data-preview="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto:eco,w_400,c_limit,eo_8/Joy_2_tmrovc"
+          data-orientation="vertical" data-title="Short-form reel"
+          aria-label="Play Short-form reel">
+          <span class="work-card__media" data-parallax-media>
+            <img src="https://res.cloudinary.com/db03j9poy/video/upload/so_auto,f_auto,q_auto,w_480,c_limit/Joy_2_tmrovc.jpg" alt="Short-form reel: Shorts edit by Nikkhil Agency"
+              loading="lazy" decoding="async" width="480" height="853">
+          </span>
+          <span class="work-card__play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></svg></span>
+          <span class="work-card__meta">
+            <span class="work-card__num">04</span>
+            <span class="work-card__title">Short-form reel</span>
+            <span class="tag">Shorts</span>
+          </span>
+        </button>
+      </li>
+      <li class="work-card work-card--v" data-work-card>
+        <button type="button" class="work-card__btn" data-lightbox
+          data-video="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto,w_720,c_limit/Nikhil_12_1_jsmvh8"
+          data-preview="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto:eco,w_400,c_limit,eo_8/Nikhil_12_1_jsmvh8"
+          data-orientation="vertical" data-title="Short-form reel"
+          aria-label="Play Short-form reel">
+          <span class="work-card__media" data-parallax-media>
+            <img src="https://res.cloudinary.com/db03j9poy/video/upload/so_auto,f_auto,q_auto,w_480,c_limit/Nikhil_12_1_jsmvh8.jpg" alt="Short-form reel: Reels / TikTok edit by Nikkhil Agency"
+              loading="lazy" decoding="async" width="480" height="853">
+          </span>
+          <span class="work-card__play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></svg></span>
+          <span class="work-card__meta">
+            <span class="work-card__num">05</span>
+            <span class="work-card__title">Short-form reel</span>
+            <span class="tag">Reels / TikTok</span>
+          </span>
+        </button>
+      </li>
+      <li class="work-card work-card--v" data-work-card>
+        <button type="button" class="work-card__btn" data-lightbox
+          data-video="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto,w_720,c_limit/website/7-peaks-investor-arena"
+          data-preview="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto:eco,w_400,c_limit,eo_8/website/7-peaks-investor-arena"
+          data-orientation="vertical" data-title="7 Peaks — Investor Arena"
+          aria-label="Play 7 Peaks — Investor Arena">
+          <span class="work-card__media" data-parallax-media>
+            <img src="https://res.cloudinary.com/db03j9poy/video/upload/so_auto,f_auto,q_auto,w_480,c_limit/website/7-peaks-investor-arena.jpg" alt="7 Peaks — Investor Arena: Branded content edit by Nikkhil Agency"
+              loading="lazy" decoding="async" width="480" height="853">
+          </span>
+          <span class="work-card__play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></svg></span>
+          <span class="work-card__meta">
+            <span class="work-card__num">06</span>
+            <span class="work-card__title">7 Peaks — Investor Arena</span>
+            <span class="tag">Branded content</span>
+          </span>
+        </button>
+      </li>
+      <li class="work-card work-card--v" data-work-card>
+        <button type="button" class="work-card__btn" data-lightbox
+          data-video="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto,w_720,c_limit/Joy_4_1_fc69un"
+          data-preview="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto:eco,w_400,c_limit,eo_8/Joy_4_1_fc69un"
+          data-orientation="vertical" data-title="Short-form reel"
+          aria-label="Play Short-form reel">
+          <span class="work-card__media" data-parallax-media>
+            <img src="https://res.cloudinary.com/db03j9poy/video/upload/so_auto,f_auto,q_auto,w_480,c_limit/Joy_4_1_fc69un.jpg" alt="Short-form reel: Motion + captions edit by Nikkhil Agency"
+              loading="lazy" decoding="async" width="480" height="853">
+          </span>
+          <span class="work-card__play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></svg></span>
+          <span class="work-card__meta">
+            <span class="work-card__num">07</span>
+            <span class="work-card__title">Short-form reel</span>
+            <span class="tag">Motion + captions</span>
+          </span>
+        </button>
+      </li>
+      <li class="work-card work-card--v" data-work-card>
+        <button type="button" class="work-card__btn" data-lightbox
+          data-video="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto,w_720,c_limit/Joy_8_1_cp0d4l"
+          data-preview="https://res.cloudinary.com/db03j9poy/video/upload/f_auto:video,q_auto:eco,w_400,c_limit,eo_8/Joy_8_1_cp0d4l"
+          data-orientation="vertical" data-title="Short-form reel"
+          aria-label="Play Short-form reel">
+          <span class="work-card__media" data-parallax-media>
+            <img src="https://res.cloudinary.com/db03j9poy/video/upload/so_auto,f_auto,q_auto,w_480,c_limit/Joy_8_1_cp0d4l.jpg" alt="Short-form reel: Reels / TikTok edit by Nikkhil Agency"
+              loading="lazy" decoding="async" width="480" height="853">
+          </span>
+          <span class="work-card__play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.3-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></svg></span>
+          <span class="work-card__meta">
+            <span class="work-card__num">08</span>
+            <span class="work-card__title">Short-form reel</span>
+            <span class="tag">Reels / TikTok</span>
+          </span>
+        </button>
+      </li></ul>
+  </div>
+</section>
+
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Services</p>
+      <h2 class="h2" data-split>Everything your content needs, <em>under one roof.</em></h2>
+    </div>
+    <ul class="services__grid">
+      <li class="service" data-reveal>
+        <span class="service__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/><path d="m10.5 9 3.5 2-3.5 2z"/></svg></span>
+        <h3 class="h3">Short-form</h3>
+        <p>Reels, TikTok and Shorts with hooks in the first second, punchy captions, music and sound design.</p>
+      </li><li class="service" data-reveal>
+        <span class="service__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3.5"/><path d="m10 9.5 4.5 2.5-4.5 2.5z"/></svg></span>
+        <h3 class="h3">YouTube long-form</h3>
+        <p>Story-first edits that keep retention high, with pacing, b-roll, graphics and thumbnails.</p>
+      </li><li class="service" data-reveal>
+        <span class="service__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5v4M8.5 21.5h7"/></svg></span>
+        <h3 class="h3">Podcast editing</h3>
+        <p>Full video episodes cleaned up and cut tight, plus clips ready for every platform.</p>
+      </li><li class="service" data-reveal>
+        <span class="service__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="15" cy="12" r="5.5"/><path d="M2.5 9h5M3.5 12h4M2.5 15h5"/></svg></span>
+        <h3 class="h3">Motion graphics</h3>
+        <p>Animated titles, lower thirds, kinetic type and custom visual elements built for your brand.</p>
+      </li><li class="service" data-reveal>
+        <span class="service__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 3v18M16.5 3v18M3 8h4.5M3 16h4.5M16.5 8H21M16.5 16H21"/></svg></span>
+        <h3 class="h3">Branded content & post</h3>
+        <p>Full post-production for brand films and campaigns: edit, colour, sound and delivery.</p>
+      </li><li class="service" data-reveal>
+        <span class="service__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20.5h18"/><path d="m4 15.5 5-5 4 3.5 7-7.5"/><path d="M15 6.5h5v5"/></svg></span>
+        <h3 class="h3">Growth strategy</h3>
+        <p>Content strategy for podcasts and creators: formats, hooks and a publishing rhythm that compounds.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="why section section--alt" id="why">
+  <div class="container why__grid">
+    <div class="why__intro">
+      <p class="eyebrow">Why Nikkhil</p>
+      <h2 class="h2" data-split>We edit while <em>you sleep.</em></h2>
+      <div class="clock" data-clock aria-live="off">
+        <div class="clock__row"><span class="clock__label">Your time</span><span class="clock__time" data-clock-you>--:--</span></div>
+        <div class="clock__bar"><span data-clock-bar></span></div>
+        <p class="clock__note" data-clock-note>Send footage tonight. Your draft is ready by morning.</p>
+      </div>
+    </div>
+    <ul class="why__list">
+      <li class="why__item" data-reveal>
+        <span class="why__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></span>
+        <div><h3 class="h3">The overnight advantage</h3><p>Our working day is your night. Send footage in the evening and wake up to a draft in your inbox.</p></div>
+      </li><li class="why__item" data-reveal>
+        <span class="why__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.9 1.4-2l-.4-1.2c-.4-1.1.4-2.3 1.6-2.3H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></span>
+        <div><h3 class="h3">We match your style</h3><p>Send a few videos you love. We learn your pacing, fonts and colours so every edit feels like you.</p></div>
+      </li><li class="why__item" data-reveal>
+        <span class="why__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7z"/><path d="M19 16.5c.2 1.5.8 2.1 2.3 2.3-1.5.2-2.1.8-2.3 2.3-.2-1.5-.8-2.1-2.3-2.3 1.5-.2 2.1-.8 2.3-2.3z"/></svg></span>
+        <div><h3 class="h3">Premium quality</h3><p>Clean cuts, considered sound and motion that looks expensive, on every video, not just the first one.</p></div>
+      </li><li class="why__item" data-reveal>
+        <span class="why__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1-4.4A8.5 8.5 0 1 1 20.5 12z"/><path d="M8.5 11h7M8.5 14h4.5"/></svg></span>
+        <div><h3 class="h3">Easy to work with</h3><p>Clear updates, simple revisions and handoff through Frame.io, Google Drive or Dropbox.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="process section" id="process" data-process>
+  <div class="container process__grid">
+    <div class="process__intro">
+      <p class="eyebrow">Process</p>
+      <h2 class="h2" data-split>Four steps. <em>Zero</em> chasing.</h2>
+      <p class="lead">A simple workflow that fits into yours, with no new tools to learn.</p>
+      <a class="btn btn--ghost magnetic " href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><span class="btn__label">Start with a call</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="process__steps">
+      <span class="process__line" aria-hidden="true"><span data-process-line></span></span>
+      <ol>
+      <li class="step" data-step>
+        <span class="step__num">01</span>
+        <div><h3 class="h3">Share footage & requirements</h3><p>Drop your files in Frame.io, Google Drive or Dropbox, along with your brief and any reference videos.</p></div>
+      </li><li class="step" data-step>
+        <span class="step__num">02</span>
+        <div><h3 class="h3">We edit & refine</h3><p>Your editor cuts, designs and polishes, matching your style and your platform.</p></div>
+      </li><li class="step" data-step>
+        <span class="step__num">03</span>
+        <div><h3 class="h3">You review & request revisions</h3><p>Leave notes right on the timeline. We turn revisions around fast.</p></div>
+      </li><li class="step" data-step>
+        <span class="step__num">04</span>
+        <div><h3 class="h3">Receive publish-ready content</h3><p>Final files, exported and named for every platform, ready to post.</p></div>
+      </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="pricing section" id="pricing">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">Pricing</p>
+      <h2 class="h2" data-split>Simple monthly plans, <em>in USD.</em></h2>
+      <p class="lead">Cancel anytime. Pay monthly.</p>
+    </div>
+    <ul class="plans"><li class="plan " data-plan>
+      
+      <h3 class="plan__name">Starter</h3>
+      <p class="plan__blurb">For creators getting consistent on short-form.</p>
+      <p class="plan__price"><span class="plan__amount" data-count="599">$599</span><span class="plan__per">/mo</span></p>
+      <ul class="plan__features"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>12 short-form reels</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Captions, music &amp; sound design</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>48-hr turnaround</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>2 revisions per video</span></li></ul>
+      <a class="btn btn--dark  btn--block" href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><span class="btn__label">Get Starter</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </li><li class="plan plan--popular" data-plan>
+      <span class="plan__badge">Most popular</span>
+      <h3 class="plan__name">Growth</h3>
+      <p class="plan__blurb">Short-form plus long-form, every month.</p>
+      <p class="plan__price"><span class="plan__amount" data-count="1199">$1,199</span><span class="plan__per">/mo</span></p>
+      <ul class="plan__features"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>20 short-form reels</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>2 long-form YouTube videos or podcast episodes (up to 20 min)</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Motion graphics</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>2 thumbnails</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>24–48 hr turnaround</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>3 revisions per video</span></li></ul>
+      <a class="btn btn--primary  btn--block" href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><span class="btn__label">Get Growth</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </li><li class="plan " data-plan>
+      
+      <h3 class="plan__name">Scale</h3>
+      <p class="plan__blurb">A dedicated editor for high-volume channels.</p>
+      <p class="plan__price"><span class="plan__amount" data-count="2199">$2,199</span><span class="plan__per">/mo</span></p>
+      <ul class="plan__features"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>30 short-form reels</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>4 long-form videos or podcast episodes (up to 45 min)</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>4 thumbnails</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Dedicated editor</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Priority 24-hr turnaround</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Unlimited revisions</span></li></ul>
+      <a class="btn btn--dark  btn--block" href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><span class="btn__label">Get Scale</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </li></ul>
+    <p class="pricing__custom">Need something different? <a href="#contact" class="link">Get a custom quote <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+<section class="b2b section section--alt" id="b2b">
+  <div class="container b2b__grid">
+    <div class="b2b__copy">
+      <p class="eyebrow">For agencies & brands</p>
+      <h2 class="h2" data-split>Your editing team, <em>on demand.</em></h2>
+      <p class="lead">For agencies, marketing teams and brands that need editing at volume, including white-label editing you deliver to your own clients.</p>
+      <ul class="b2b__points">
+        <li data-reveal><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><strong>White-label & NDA-friendly</strong><span>We edit under your brand. Your clients only ever see you.</span></div></li><li data-reveal><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><strong>A dedicated editing team</strong><span>The same editors on your account, learning your clients’ styles.</span></div></li><li data-reveal><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><strong>Volume pricing</strong><span>Rates that make sense at 20, 50 or 100+ videos a month.</span></div></li><li data-reveal><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><strong>Fits your workflow</strong><span>Your brand guide, your project tool, your deadlines.</span></div></li>
+      </ul>
+      <a class="btn btn--dark magnetic " href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><span class="btn__label">Book a partnership call</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <form class="form card" data-form="b2b" novalidate>
+      <h3 class="h3">Partnership enquiry</h3>
+      <input type="hidden" name="subject" value="B2B enquiry: Nikkhil Agency website">
+      <input type="hidden" name="enquiry_type" value="B2B">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form__row">
+        <label class="field"><span>Name</span><input name="name" required autocomplete="name"></label>
+        <label class="field"><span>Company</span><input name="company" required autocomplete="organization"></label>
+      </div>
+      <div class="form__row">
+        <label class="field"><span>Work email</span><input type="email" name="email" required autocomplete="email"></label>
+        <label class="field"><span>Website</span><input type="url" name="website" placeholder="https://" autocomplete="url"></label>
+      </div>
+      <div class="form__row">
+        <label class="field"><span>Monthly video volume</span>
+          <select name="monthly_volume" required>
+            <option value="">Select…</option>
+            <option>Under 20</option><option>20–50</option><option>50–100</option><option>100+</option>
+          </select>
+        </label>
+        <label class="field"><span>Type of content</span><input name="content_type" placeholder="e.g. Reels, podcasts, ads"></label>
+      </div>
+      <label class="field"><span>Message</span><textarea name="message" rows="3" required></textarea></label>
+      <button class="btn btn--primary btn--block" type="submit"><span class="btn__label">Send enquiry</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      <p class="form__status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Kind words</p>
+      <h2 class="h2" data-split>Founders who <em>trust</em> us with their content.</h2>
+    </div>
+    <ul class="quotes">
+      <li class="quote" data-reveal>
+        <svg class="quote__mark" viewBox="0 0 40 32" aria-hidden="true"><path fill="currentColor" d="M0 32V19.2C0 8.5 5.4 2 16 0l2 4.8C12 6.6 9.6 10 9.4 14.4H16V32zm22 0V19.2C22 8.5 27.4 2 38 0l2 4.8c-6 1.8-8.4 5.2-8.6 9.6H38V32z"/></svg>
+        <blockquote><p>The quality is excellent and delivery is always on time. They understood our brand’s unique style and kept every video true to it.</p></blockquote>
+        <figure class="quote__who">
+          <img src="https://res.cloudinary.com/db03j9poy/image/upload/f_auto,q_auto,w_112,h_112,c_fill,g_face/Imran_Gardezi_PFP_kcidd1" alt="Imran Gardezi" width="56" height="56" loading="lazy" decoding="async">
+          <figcaption><strong>Imran Gardezi</strong><span>Founder, Modh</span></figcaption>
+        </figure>
+      </li><li class="quote" data-reveal>
+        <svg class="quote__mark" viewBox="0 0 40 32" aria-hidden="true"><path fill="currentColor" d="M0 32V19.2C0 8.5 5.4 2 16 0l2 4.8C12 6.6 9.6 10 9.4 14.4H16V32zm22 0V19.2C22 8.5 27.4 2 38 0l2 4.8c-6 1.8-8.4 5.2-8.6 9.6H38V32z"/></svg>
+        <blockquote><p>They helped refine our brand style and turned our podcast into genuinely creative videos — with fast turnarounds every time.</p></blockquote>
+        <figure class="quote__who">
+          <img src="https://res.cloudinary.com/db03j9poy/image/upload/f_auto,q_auto,w_112,h_112,c_fill,g_face/ww_ckaskk" alt="Hamel Husain" width="56" height="56" loading="lazy" decoding="async">
+          <figcaption><strong>Hamel Husain</strong><span>Founder, Maven</span></figcaption>
+        </figure>
+      </li><li class="quote" data-reveal>
+        <svg class="quote__mark" viewBox="0 0 40 32" aria-hidden="true"><path fill="currentColor" d="M0 32V19.2C0 8.5 5.4 2 16 0l2 4.8C12 6.6 9.6 10 9.4 14.4H16V32zm22 0V19.2C22 8.5 27.4 2 38 0l2 4.8c-6 1.8-8.4 5.2-8.6 9.6H38V32z"/></svg>
+        <blockquote><p>Our content quality noticeably improved, and everything was delivered on time.</p></blockquote>
+        <figure class="quote__who">
+          <img src="https://res.cloudinary.com/db03j9poy/image/upload/f_auto,q_auto,w_112,h_112,c_fill,g_face/channels4_profile_xl5opy" alt="Robert" width="56" height="56" loading="lazy" decoding="async">
+          <figcaption><strong>Robert</strong><span>Founder, Clarity</span></figcaption>
+        </figure>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq section section--alt" id="faq">
+  <div class="container faq__grid">
+    <div>
+      <p class="eyebrow">FAQ</p>
+      <h2 class="h2" data-split>Good <em>questions.</em></h2>
+      <p class="lead">Something else on your mind? <a class="link" href="mailto:nikkhil.agency@gmail.com">Email us</a> or <a class="link" href="https://wa.me/919460922273" target="_blank" rel="noopener">message on WhatsApp</a>.</p>
+    </div>
+    <div class="faq__list">
+      <details class="faq__item" data-reveal>
+        <summary><span>How fast is turnaround?</span><i aria-hidden="true"></i></summary>
+        <div class="faq__answer"><p>It depends on your plan: 48 hours on Starter, 24–48 hours on Growth and priority 24-hour turnaround on Scale. Because we work while you sleep, most drafts land by your morning.</p></div>
+      </details><details class="faq__item" data-reveal>
+        <summary><span>How do revisions work?</span><i aria-hidden="true"></i></summary>
+        <div class="faq__answer"><p>Leave notes on the draft and we’ll update it. Starter includes 2 revisions per video, Growth includes 3, and Scale includes unlimited revisions.</p></div>
+      </details><details class="faq__item" data-reveal>
+        <summary><span>How do I send you footage?</span><i aria-hidden="true"></i></summary>
+        <div class="faq__answer"><p>However suits you: Frame.io, Google Drive or Dropbox. Share a folder once and we’ll deliver finished files back to the same place.</p></div>
+      </details><details class="faq__item" data-reveal>
+        <summary><span>You’re in a different time zone. Is that a problem?</span><i aria-hidden="true"></i></summary>
+        <div class="faq__answer"><p>It’s the advantage. Our working hours fall during your night, so you send footage in the evening and review a draft the next morning. We overlap with your day for calls and quick questions.</p></div>
+      </details><details class="faq__item" data-reveal>
+        <summary><span>How does payment work?</span><i aria-hidden="true"></i></summary>
+        <div class="faq__answer"><p>Plans are billed monthly in USD. We’ll share invoice and payment details once you’re ready to start.</p></div>
+      </details><details class="faq__item" data-reveal>
+        <summary><span>Can I cancel?</span><i aria-hidden="true"></i></summary>
+        <div class="faq__answer"><p>Yes, anytime. Plans are month to month with no long-term contract.</p></div>
+      </details><details class="faq__item" data-reveal>
+        <summary><span>Can you match my existing style?</span><i aria-hidden="true"></i></summary>
+        <div class="faq__answer"><p>Yes, that’s where we start. Send a few videos you love (yours or anyone’s) and your brand assets, and we’ll match your pacing, captions, fonts and colours.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="container cta__grid">
+    <div class="cta__copy">
+      <p class="eyebrow eyebrow--light">Let’s talk</p>
+      <h2 class="cta__title" data-split>Ready for content that <em>converts?</em></h2>
+      <p class="cta__lead">Book a free 30-minute discovery call, or send us a message. We usually reply within one business day.</p>
+      <div class="cta__actions">
+        <a class="btn btn--primary magnetic " href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><span class="btn__label">Book a call</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+      <ul class="cta__channels">
+        <li><a href="https://wa.me/919460922273" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.8 9.8 0 0 0-8.4 14.8L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 17.9a8.1 8.1 0 0 1-4.2-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.1 8.1 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp<small>+91 94609 22273</small></span></a></li>
+        <li><a href="mailto:nikkhil.agency@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><span>Email<small>nikkhil.agency@gmail.com</small></span></a></li>
+        <li><a href="https://calendly.com/nikkhil-agency/30min" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span>Calendly<small>30-min discovery call</small></span></a></li>
+      </ul>
+    </div>
+    <form class="form card" data-form="contact" novalidate>
+      <h3 class="h3">Tell us about your project</h3>
+      <input type="hidden" name="subject" value="New lead: Nikkhil Agency website">
+      <input type="hidden" name="enquiry_type" value="Client">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form__row">
+        <label class="field"><span>Name</span><input name="name" required autocomplete="name"></label>
+        <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email"></label>
+      </div>
+      <label class="field"><span>What do you need?</span>
+        <select name="service">
+          <option>Short-form videos</option><option>YouTube long-form</option><option>Podcast editing</option>
+          <option>Motion graphics</option><option>Branded content</option><option>Not sure yet</option>
+        </select>
+      </label>
+      <label class="field"><span>Channel or website <em>(optional)</em></span><input name="channel" placeholder="https://"></label>
+      <label class="field"><span>Message</span><textarea name="message" rows="3" required></textarea></label>
+      <button class="btn btn--primary btn--block" type="submit"><span class="btn__label">Send message</span><span class="btn__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      <p class="form__status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a class="wordmark wordmark--lg" href="#top">Nikkhil<span>.</span></a>
+    <p class="footer__tag">Video content built to hook, hold and convert.</p>
+    <div class="footer__links">
+      <a href="mailto:nikkhil.agency@gmail.com">nikkhil.agency@gmail.com</a>
+      <a href="https://wa.me/919460922273" target="_blank" rel="noopener">WhatsApp +91 94609 22273</a>
+      
+    </div>
+    <p class="footer__copy">© 2026 Nikkhil Agency. All rights reserved.</p>
+  </div>
+</footer>
+
+<dialog class="lightbox" data-lightbox-dialog aria-label="Video player">
+  <button class="lightbox__close" type="button" data-lightbox-close aria-label="Close video">×</button>
+  <div class="lightbox__stage"><video controls playsinline data-lightbox-video></video></div>
+</dialog>
+<script>window.__SITE__={"web3formsKey":"YOUR_WEB3FORMS_ACCESS_KEY","email":"nikkhil.agency@gmail.com"}</script>
+  </body>
 </html>
